@@ -16,7 +16,7 @@
 >     - si relance, on vérifie les actions de j1 (suit/passe)
 >     - sinon, on passe à la suite
 
- **- vérifier si aucun joueur n'a passé après avoir parlé : **
+ **- vérifier si aucun joueur n'a passé après avoir parlé :**
 >     - faux si le joueur choisi une autre action
 >     - vrai si le joueur choisi passe
 
